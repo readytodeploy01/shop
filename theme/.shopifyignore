@@ -1,9 +1,4 @@
 # Files that should not be uploaded to Shopify
-.github/
-.gitignore
-.shopifyignore
-README.md
-SETUP.md
 node_modules/
 package.json
 package-lock.json

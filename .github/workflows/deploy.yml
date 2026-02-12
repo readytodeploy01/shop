@@ -20,4 +20,4 @@ jobs:
           SHOPIFY_CLI_THEME_TOKEN: ${{ secrets.SHOPIFY_THEME_ACCESS_PASSWORD }}
           SHOPIFY_FLAG_STORE: ${{ secrets.SHOPIFY_STORE_URL }}
         run: |
-          shopify theme push --path . --theme ${{ secrets.SHOPIFY_THEME_ID }}
+          shopify theme push --path theme --theme ${{ secrets.SHOPIFY_THEME_ID }}

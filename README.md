@@ -10,19 +10,20 @@ This repository manages the Shopify theme for your store with automated linting 
    cd shop
    ```
 
-2. **Unzip your theme** (`Theme.zip`) and copy the contents into the repo root. Your directory should look like:
+2. **Unzip your theme** (`Theme.zip`) and copy the contents into the `theme/` directory. Your directory should look like:
    ```
    shop/
-   ├── assets/
-   ├── config/
-   ├── layout/
-   ├── locales/
-   ├── sections/
-   ├── snippets/
-   ├── templates/
+   ├── theme/
+   │   ├── assets/
+   │   ├── config/
+   │   ├── layout/
+   │   ├── locales/
+   │   ├── sections/
+   │   ├── snippets/
+   │   ├── templates/
+   │   └── .shopifyignore
    ├── .github/
    ├── .gitignore
-   ├── .shopifyignore
    └── README.md
    ```
 
@@ -69,5 +70,5 @@ To develop locally with live preview:
 npm install -g @shopify/cli @shopify/theme
 
 # Start local dev server
-shopify theme dev --store your-store.myshopify.com
+shopify theme dev --path theme --store your-store.myshopify.com
 ```
